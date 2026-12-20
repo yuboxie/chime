@@ -3,7 +3,7 @@
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2510.00567)
 [![Paper](https://img.shields.io/badge/Paper-EMNLP_2025-red)](https://aclanthology.org/2025.emnlp-main.863/)
 [![Dataset](https://img.shields.io/badge/Dataset-Available-green)](https://github.com/yuboxie/chime)
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > **Are Large Language Models Chronically Online Surfers? A Dataset for Chinese Internet Meme Explanation**
 >
@@ -153,7 +153,7 @@ If you use the CHIME dataset in your research, please cite our paper:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The CHIME dataset and documentation are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic, PBC and the other parties defined there from the license grant.
 
 ## 📧 Contact
 
@@ -167,4 +167,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Note**: This dataset is intended for research purposes only. Please use responsibly and consider the ethical implications of your research.
+**Note**: We created CHIME for research. Please use it responsibly and consider the ethical implications of your work.
